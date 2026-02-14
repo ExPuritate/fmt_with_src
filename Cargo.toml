@@ -1,0 +1,7 @@
+[package]
+name = "fmt_with_src"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+proc_macros = { package = "fmt_with_src_proc_macros", path = "./proc" }
