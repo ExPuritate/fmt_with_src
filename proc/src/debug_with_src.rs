@@ -239,7 +239,7 @@ pub fn impl_enum(
     })
 }
 
-static CRATE_NAME_STR: &str = "pura_lingua_compiler4pura_lingua_fmt_with_src";
+static CRATE_NAME_STR: &str = "fmt_with_src";
 
 pub fn impl_struct(
     _attrs: Vec<Attribute>,
